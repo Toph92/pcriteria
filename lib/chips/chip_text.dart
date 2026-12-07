@@ -1,7 +1,7 @@
 import 'package:criteria/chips/chip_controllers.dart';
 import 'package:criteria/chips/chip_decorator.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 export 'package:flutter/services.dart';
 

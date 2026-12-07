@@ -1,5 +1,5 @@
 import 'package:criteria/chips/chips.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:toolbox/toolbox.dart'; // here is the barrel export
 import 'data.dart';
 

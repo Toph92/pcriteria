@@ -1,7 +1,7 @@
 import 'package:criteria/chips/chip_controllers.dart';
 import 'package:criteria/chips/chip_decorator.dart';
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ChipDate extends StatefulWidget {
   const ChipDate({required this.controller, super.key});

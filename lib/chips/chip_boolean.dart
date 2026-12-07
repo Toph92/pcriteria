@@ -1,6 +1,6 @@
 import 'package:criteria/chips/chip_controllers.dart';
 import 'package:criteria/chips/chip_decorator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ChipBoolean extends StatefulWidget {
   const ChipBoolean({required this.controller, super.key});

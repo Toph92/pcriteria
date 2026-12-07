@@ -1,5 +1,5 @@
 import 'package:criteria/chips/chips.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:showcase/views/common.dart';
 
 class Page7 extends StatefulWidget {

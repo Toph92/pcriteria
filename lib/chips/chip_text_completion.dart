@@ -2,9 +2,9 @@ import 'package:criteria/chips/chip_controllers.dart';
 import 'package:criteria/chips/chip_decorator.dart';
 import 'package:criteria/chips/chip_text_completion_single.dart';
 import 'package:criteria/utils/string_extensions.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:material_ui/material_ui.dart';
 
 export 'package:criteria/utils/string_extensions.dart';
 export 'package:flutter/services.dart';

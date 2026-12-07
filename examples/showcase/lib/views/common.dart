@@ -4,10 +4,9 @@ import 'package:country_flags/country_flags.dart';
 import 'package:crc32_checksum/crc32_checksum.dart';
 import 'package:criteria/chips/chips.dart';
 import 'package:criteria/credentials.dart';
-
-import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:http/http.dart' as http;
+import 'package:material_ui/material_ui.dart';
 
 ChipGroup? gr1, gr2, gr3;
 ChipsController? chipsListControllers;
@@ -732,7 +731,6 @@ List<ChipListItem> dpe = [
 ];
 
 class User extends SearchEntry {
-  @override
   factory User.from(SearchEntry other) {
     if (other is User) {
       return other.copyWith();

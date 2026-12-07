@@ -1,8 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:criteria/chips/chips.dart';
+import 'package:material_ui/material_ui.dart';
 
 class User extends SearchEntry {
-  @override
   factory User.from(SearchEntry other) {
     if (other is User) {
       return other.copyWith();

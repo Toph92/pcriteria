@@ -10,7 +10,7 @@ import 'package:criteria/chips/chip_text_completion.dart';
 import 'package:criteria/chips/chip_text_completion_single.dart';
 import 'package:criteria/chips/config.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:toolbox/toolbox.dart';
 
 export 'package:criteria/utils/string_extensions.dart';

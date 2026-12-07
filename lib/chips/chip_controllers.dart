@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:criteria/chips/chip_text_completion.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 enum ChipType {

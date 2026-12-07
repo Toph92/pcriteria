@@ -1,8 +1,10 @@
 import 'dart:convert';
-import 'package:criteria/criteria.dart';
+
 import 'package:criteria/credentials.dart';
-import 'package:flutter/material.dart';
+import 'package:criteria/criteria.dart';
 import 'package:http/http.dart' as http;
+import 'package:material_ui/material_ui.dart';
+
 import 'user.dart';
 
 void main() {

@@ -1,10 +1,9 @@
-import 'package:criteria/chips/chips.dart';
 import 'package:country_flags/country_flags.dart';
-import 'package:flutter/material.dart';
+import 'package:criteria/chips/chips.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// User class to represent a client with autocomplete
 class User extends SearchEntry {
-  @override
   factory User.from(User other) {
     return other.copyWith();
   }
